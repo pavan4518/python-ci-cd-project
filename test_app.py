@@ -1,6 +1,6 @@
-from app import add, subtract, multiply, divide
-
 import pytest
+
+from app import add, divide, multiply, subtract
 
 
 def test_add():
@@ -22,6 +22,3 @@ def test_divide():
 def test_divide_by_zero():
     with pytest.raises(ValueError):
         divide(10, 0)
-```[cite: 1]
-
-Quick note: unlike the earlier snippet, this version expects `divide(10, 0)` to raise `ValueError` rather than `ZeroDivisionError`[cite: 1].
